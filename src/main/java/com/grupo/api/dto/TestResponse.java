@@ -9,7 +9,7 @@ public class TestResponse {
         description = "Mensaje que indica si la API está funcionando correctamente",
         example = "API funcionando correctamente desde el Service"
     )
-    private String mensaje;
+    final private String mensaje;
 
     public TestResponse(String mensaje) {
         this.mensaje = mensaje;
